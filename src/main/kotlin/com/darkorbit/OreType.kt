@@ -73,4 +73,5 @@ enum class OreType {
 	/* 69 */ ETHER_SHARD,
 	/* 70 */ OUROBOROS_ALLOY,
 	/* 71 */ UMBRA_ALLOY,
+	/* 72 */ NEON_PRISM,
 }

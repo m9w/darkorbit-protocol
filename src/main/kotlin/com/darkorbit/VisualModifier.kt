@@ -164,4 +164,5 @@ enum class VisualModifier {
 	/* 160 */ RADIATION_GUIDE,
 	/* 161 */ DA_AFTERSHOCK_ENEMY,
 	/* 162 */ DA_AFTERSHOCK_FRIENDLY,
+	/* 163 */ CANNON_SKILL_AURUM,
 }
