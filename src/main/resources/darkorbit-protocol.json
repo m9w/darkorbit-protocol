@@ -7593,7 +7593,7 @@
     "rankRewards": "List:RankRewardRangeModule"
   },
   "Birthday2025GateRewardCommand#40366": {
-    "lootShowCommandList": "List:EventLootShowCommand",
+    "lootShowCommandList": "unknown",
     "costAmount": "i32/28",
     "costLootId": "String",
     "level": "i32/24",

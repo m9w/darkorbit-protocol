@@ -5,5 +5,5 @@ interface Birthday2025GateRewardCommand : ProtocolPacket {
 	var costLootId: String
 	var level: Int
 	var lootProbabilityModuleList: MutableList<LootProbabilityModule>
-	var lootShowCommandList: MutableList<EventLootShowCommand>
+	var lootShowCommandList: unknown
 }
