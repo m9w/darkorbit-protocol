@@ -6515,7 +6515,7 @@
     "amount": "i32/5"
   },
   "HangarShipsCommand#25912": {
-    "items": "List:InventoryItemPack",
+    "items": "unknown",
     "ships": "List:HangarShipBriefCommand",
     "drones": "List:HangarShipDroneView",
     "allDesignPack": "List:ShipDesignPack",
@@ -6531,7 +6531,7 @@
   },
   "SkylabStorageInfoCommand#26023": {
     "efficiency": "i32/9",
-    "infoOreList": "List:SkylabStorageOreCommand"
+    "infoOreList": "List2:SkylabStorageOreCommand"
   },
   "RogueLiteInventoryCommand#26062": {
     "equipments": "List:InventoryItemModule",
@@ -7593,7 +7593,7 @@
     "rankRewards": "List:RankRewardRangeModule"
   },
   "Birthday2025GateRewardCommand#40366": {
-    "lootShowCommandList": "unknown",
+    "lootShowCommandList": "List:EventLootShowCommand",
     "costAmount": "i32/28",
     "costLootId": "String",
     "level": "i32/24",
